@@ -4,6 +4,11 @@ A polished futuristic browser survival racer. Ride a hover-bike down a three-lan
 
 **Outrun the grid. Don't blink.**
 
+
+## Gameplay
+
+![A neon hover-bike racing along the night grid in NEON RUSH](docs/screenshots/ride.jpg)
+
 ## Play
 
 - Local: `npm install && npm run dev` then open the printed URL (usually `http://localhost:5173`)
